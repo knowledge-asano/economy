@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-11-30T02:47:21+00:00",
+  "attempted_at": "2026-11-30T21:32:36+00:00",
   "metrics": {
     "jp10": {
       "value": 2.709,
@@ -8,7 +8,7 @@
       "source": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-11-30T02:46:31+00:00",
+      "fetched_at": "2026-11-30T21:31:46+00:00",
       "status": "ok",
       "history": [
         {
@@ -91,7 +91,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-11-30T02:46:30+00:00",
+      "fetched_at": "2026-11-30T21:31:46+00:00",
       "status": "ok",
       "released": "2026-11-20"
     },
@@ -101,7 +101,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-11-30T02:46:30+00:00",
+      "fetched_at": "2026-11-30T21:31:46+00:00",
       "status": "ok",
       "released": "2026-11-20"
     },
@@ -111,7 +111,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-11-30T02:46:30+00:00",
+      "fetched_at": "2026-11-30T21:31:46+00:00",
       "status": "ok",
       "released": "2026-11-20"
     },
@@ -139,7 +139,7 @@
       "source": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf",
       "unit": "%",
       "frequency": "政策決定日",
-      "fetched_at": "2026-11-30T02:46:32+00:00",
+      "fetched_at": "2026-11-30T21:31:48+00:00",
       "status": "ok"
     },
     "brent": {
@@ -9091,12 +9091,12 @@
   },
   "errors": {
     "fx": "TimeoutError: The read operation timed out",
-    "us10": "TimeoutError: The read operation timed out",
     "wti": "TimeoutError: The read operation timed out",
     "brent": "TimeoutError: The read operation timed out",
+    "us10": "TimeoutError: The read operation timed out",
     "us_cpi_release": "HTTPError: HTTP Error 403: Forbidden",
-    "us_policy_high": "TimeoutError: The read operation timed out",
-    "us_policy_low": "TimeoutError: The read operation timed out"
+    "us_policy_low": "TimeoutError: The read operation timed out",
+    "us_policy_high": "TimeoutError: The read operation timed out"
   },
   "mode": "official-public-observations",
   "stock_indices": "official_links_only"
