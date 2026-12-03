@@ -1,19 +1,23 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-02T16:53:12+00:00",
+  "attempted_at": "2026-12-03T10:25:39+00:00",
   "metrics": {
     "jp10": {
-      "value": 2.724,
-      "date": "2026-12-01",
+      "value": 2.783,
+      "date": "2026-12-02",
       "source": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-02T16:52:23+00:00",
+      "fetched_at": "2026-12-03T10:24:49+00:00",
       "status": "ok",
       "history": [
         {
           "date": "2026-12-01",
           "value": 2.724
+        },
+        {
+          "date": "2026-12-02",
+          "value": 2.783
         }
       ]
     },
@@ -23,7 +27,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-02T16:52:22+00:00",
+      "fetched_at": "2026-12-03T10:24:49+00:00",
       "status": "ok",
       "released": "2026-11-20"
     },
@@ -33,7 +37,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-02T16:52:22+00:00",
+      "fetched_at": "2026-12-03T10:24:49+00:00",
       "status": "ok",
       "released": "2026-11-20"
     },
@@ -43,7 +47,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-02T16:52:22+00:00",
+      "fetched_at": "2026-12-03T10:24:49+00:00",
       "status": "ok",
       "released": "2026-11-20"
     },
@@ -71,7 +75,7 @@
       "source": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261030a.pdf",
       "unit": "%",
       "frequency": "政策決定日",
-      "fetched_at": "2026-12-02T16:52:23+00:00",
+      "fetched_at": "2026-12-03T10:24:50+00:00",
       "status": "ok"
     },
     "brent": {
@@ -9022,10 +9026,10 @@
     }
   },
   "errors": {
-    "us10": "TimeoutError: The read operation timed out",
-    "brent": "TimeoutError: The read operation timed out",
     "fx": "TimeoutError: The read operation timed out",
     "wti": "TimeoutError: The read operation timed out",
+    "us10": "TimeoutError: The read operation timed out",
+    "brent": "TimeoutError: The read operation timed out",
     "us_cpi_release": "HTTPError: HTTP Error 403: Forbidden",
     "us_policy_low": "TimeoutError: The read operation timed out",
     "us_policy_high": "TimeoutError: The read operation timed out"
