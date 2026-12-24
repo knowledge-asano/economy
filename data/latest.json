@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-23T15:52:41+00:00",
+  "attempted_at": "2026-12-24T01:33:55+00:00",
   "metrics": {
     "jp10": {
-      "value": 2.754,
-      "date": "2026-12-22",
+      "value": 2.774,
+      "date": "2026-12-23",
       "source": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "history": [
         {
@@ -74,6 +74,10 @@
         {
           "date": "2026-12-22",
           "value": 2.754
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2.774
         }
       ]
     },
@@ -83,7 +87,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-23T15:52:41+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "released": "2026-12-18"
     },
@@ -93,7 +97,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-23T15:52:41+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "released": "2026-12-18"
     },
@@ -103,7 +107,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-23T15:52:41+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "released": "2026-12-18"
     },
@@ -113,7 +117,7 @@
       "source": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok"
     },
     "us_core": {
@@ -122,7 +126,7 @@
       "source": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok"
     },
     "jp_policy": {
@@ -131,38 +135,18 @@
       "source": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "unit": "%",
       "frequency": "政策決定日",
-      "fetched_at": "2026-12-23T15:52:41+00:00",
+      "fetched_at": "2026-12-24T01:33:55+00:00",
       "status": "ok"
     },
     "brent": {
-      "value": 83.33,
-      "date": "2026-12-15",
+      "value": 93.05,
+      "date": "2026-12-22",
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "unit": "ドル／バレル",
       "frequency": "日次",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:53+00:00",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-07-03",
-          "value": 70.42
-        },
-        {
-          "date": "2025-07-04",
-          "value": 71.03
-        },
-        {
-          "date": "2025-07-07",
-          "value": 71.95
-        },
-        {
-          "date": "2025-07-08",
-          "value": 72.5
-        },
-        {
-          "date": "2025-07-09",
-          "value": 71.98
-        },
         {
           "date": "2025-07-10",
           "value": 70.38
@@ -1622,38 +1606,38 @@
         {
           "date": "2026-12-15",
           "value": 83.33
+        },
+        {
+          "date": "2026-12-16",
+          "value": 85.39
+        },
+        {
+          "date": "2026-12-17",
+          "value": 92.59
+        },
+        {
+          "date": "2026-12-18",
+          "value": 90.39
+        },
+        {
+          "date": "2026-12-21",
+          "value": 92.01
+        },
+        {
+          "date": "2026-12-22",
+          "value": 93.05
         }
       ]
     },
     "wti": {
-      "value": 77.73,
-      "date": "2026-12-15",
+      "value": 86.64,
+      "date": "2026-12-22",
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
       "unit": "ドル／バレル",
       "frequency": "日次",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:53+00:00",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-06-25",
-          "value": 65.98
-        },
-        {
-          "date": "2025-06-26",
-          "value": 66.44
-        },
-        {
-          "date": "2025-06-27",
-          "value": 66.66
-        },
-        {
-          "date": "2025-06-30",
-          "value": 66.3
-        },
-        {
-          "date": "2025-07-01",
-          "value": 66.64
-        },
         {
           "date": "2025-07-02",
           "value": 68.66
@@ -3113,6 +3097,26 @@
         {
           "date": "2026-12-15",
           "value": 77.73
+        },
+        {
+          "date": "2026-12-16",
+          "value": 80.1
+        },
+        {
+          "date": "2026-12-17",
+          "value": 83.67
+        },
+        {
+          "date": "2026-12-18",
+          "value": 83.67
+        },
+        {
+          "date": "2026-12-21",
+          "value": 84.47
+        },
+        {
+          "date": "2026-12-22",
+          "value": 86.64
         }
       ]
     },
@@ -3122,7 +3126,7 @@
       "source": "https://fred.stlouisfed.org/series/DEXJPUS",
       "unit": "円／ドル",
       "frequency": "日次",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "history": [
         {
@@ -4609,17 +4613,13 @@
     },
     "us10": {
       "value": 5.02,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "https://fred.stlouisfed.org/series/DGS10",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-06-30",
-          "value": 4.24
-        },
         {
           "date": "2025-07-01",
           "value": 4.26
@@ -6095,6 +6095,10 @@
         {
           "date": "2026-12-21",
           "value": 5.02
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.02
         }
       ]
     },
@@ -6104,7 +6108,7 @@
       "source": "https://fred.stlouisfed.org/series/DFEDTARU",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "history": [
         {
@@ -7595,7 +7599,7 @@
       "source": "https://fred.stlouisfed.org/series/DFEDTARL",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-23T15:52:40+00:00",
+      "fetched_at": "2026-12-24T01:33:54+00:00",
       "status": "ok",
       "history": [
         {
