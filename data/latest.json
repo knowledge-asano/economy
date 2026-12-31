@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-30T16:18:41+00:00",
+  "attempted_at": "2026-12-31T01:45:46+00:00",
   "metrics": {
     "jp10": {
       "value": 2.765,
@@ -8,7 +8,7 @@
       "source": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok",
       "history": [
         {
@@ -95,7 +95,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok",
       "released": "2026-12-18"
     },
@@ -105,7 +105,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok",
       "released": "2026-12-18"
     },
@@ -115,7 +115,7 @@
       "source": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok",
       "released": "2026-12-18"
     },
@@ -125,7 +125,7 @@
       "source": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok"
     },
     "us_core": {
@@ -134,7 +134,7 @@
       "source": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "unit": "%",
       "frequency": "月次・前年比",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok"
     },
     "jp_policy": {
@@ -143,30 +143,18 @@
       "source": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "unit": "%",
       "frequency": "政策決定日",
-      "fetched_at": "2026-12-30T16:18:41+00:00",
+      "fetched_at": "2026-12-31T01:45:46+00:00",
       "status": "ok"
     },
     "brent": {
-      "value": 93.05,
-      "date": "2026-12-22",
+      "value": 88.09,
+      "date": "2026-12-29",
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "unit": "ドル／バレル",
       "frequency": "日次",
-      "fetched_at": "2026-12-30T16:18:39+00:00",
+      "fetched_at": "2026-12-31T01:45:44+00:00",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-07-10",
-          "value": 70.38
-        },
-        {
-          "date": "2025-07-11",
-          "value": 72.06
-        },
-        {
-          "date": "2025-07-14",
-          "value": 70.96
-        },
         {
           "date": "2025-07-15",
           "value": 70.27
@@ -1634,34 +1622,30 @@
         {
           "date": "2026-12-22",
           "value": 93.05
+        },
+        {
+          "date": "2026-12-23",
+          "value": 90.23
+        },
+        {
+          "date": "2026-12-24",
+          "value": 90.11
+        },
+        {
+          "date": "2026-12-29",
+          "value": 88.09
         }
       ]
     },
     "wti": {
-      "value": 86.64,
-      "date": "2026-12-22",
+      "value": 80.9,
+      "date": "2026-12-29",
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
       "unit": "ドル／バレル",
       "frequency": "日次",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:44+00:00",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-07-02",
-          "value": 68.66
-        },
-        {
-          "date": "2025-07-03",
-          "value": 68.13
-        },
-        {
-          "date": "2025-07-07",
-          "value": 69.16
-        },
-        {
-          "date": "2025-07-08",
-          "value": 69.55
-        },
         {
           "date": "2025-07-09",
           "value": 69.61
@@ -3125,6 +3109,22 @@
         {
           "date": "2026-12-22",
           "value": 86.64
+        },
+        {
+          "date": "2026-12-23",
+          "value": 84.02
+        },
+        {
+          "date": "2026-12-24",
+          "value": 83.18
+        },
+        {
+          "date": "2026-12-28",
+          "value": 82.42
+        },
+        {
+          "date": "2026-12-29",
+          "value": 80.9
         }
       ]
     },
@@ -3134,7 +3134,7 @@
       "source": "https://fred.stlouisfed.org/series/DEXJPUS",
       "unit": "円／ドル",
       "frequency": "日次",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:44+00:00",
       "status": "ok",
       "history": [
         {
@@ -4620,18 +4620,14 @@
       ]
     },
     "us10": {
-      "value": 5.04,
-      "date": "2026-12-28",
+      "value": 5.07,
+      "date": "2026-12-29",
       "source": "https://fred.stlouisfed.org/series/DGS10",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:44+00:00",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-07-07",
-          "value": 4.4
-        },
         {
           "date": "2025-07-08",
           "value": 4.42
@@ -6107,6 +6103,10 @@
         {
           "date": "2026-12-28",
           "value": 5.04
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5.07
         }
       ]
     },
@@ -6116,7 +6116,7 @@
       "source": "https://fred.stlouisfed.org/series/DFEDTARU",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok",
       "history": [
         {
@@ -7607,7 +7607,7 @@
       "source": "https://fred.stlouisfed.org/series/DFEDTARL",
       "unit": "%",
       "frequency": "日次",
-      "fetched_at": "2026-12-30T16:18:40+00:00",
+      "fetched_at": "2026-12-31T01:45:45+00:00",
       "status": "ok",
       "history": [
         {
